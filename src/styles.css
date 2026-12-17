@@ -13,3 +13,83 @@
 @media(max-width:680px){.section-wrap,.navbar{width:calc(100% - 38px)}.navbar{height:72px}.mobile-toggle{display:block}.nav-links{display:none;position:absolute;top:72px;left:-19px;right:-19px;padding:22px 24px 25px;background:#0b1120;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:20px}.nav-links.open{display:flex}.nav-links .nav-cta{justify-content:center}.hero{display:flex;flex-direction:column;align-items:stretch;padding-top:62px;min-height:auto;padding-bottom:90px}.hero-copy{z-index:3}.availability{margin-bottom:35px;font-size:8px}.hero h1{font-size:clamp(47px,12vw,65px);letter-spacing:-3.5px}.hero-description{font-size:13px}.hero-socials{flex-wrap:wrap;line-height:1.7}.hero-visual{height:380px;margin-top:25px;transform:none}.code-window{width:min(360px,92%)}.orbit-a{width:350px}.orbit-b{width:300px;height:300px}.orbit-c{width:380px}.chip-top{right:0;top:25px}.chip-bottom{left:0;bottom:22px}.label-one{left:10px}.label-three{right:0}.scroll-cue{bottom:25px}.section-pad{padding-top:82px}.section-head{margin-bottom:32px}.section-head h2{font-size:36px}.about-grid{grid-template-columns:1fr;gap:30px}.about-story{padding-left:18px}.story-lead{font-size:17px}.stats-panel{max-width:100%}.stat-card{min-height:130px;padding:20px}.stat-card strong{font-size:30px}.experience-top{flex-direction:column;gap:9px}.experience-date{order:-1}.experience-card{padding:22px 19px}.timeline-item{gap:10px}.experience-card h3{font-size:18px}.experience-card li{font-size:11px}.skills-grid{grid-template-columns:1fr 1fr;gap:10px}.skill-card{padding:17px}.skill-card h3{font-size:14px}.skill-pills span{font-size:8px;padding:6px 7px}.toolbelt{align-items:flex-start;flex-direction:column}.toolbelt-items{gap:13px}.projects-grid{grid-template-columns:1fr}.project-info>p{min-height:0}.education-card{padding:25px 21px;grid-template-columns:1fr;gap:17px}.education-symbol{width:48px;height:48px}.education-content h2{font-size:29px}.education-content h3{line-height:1.6}.education-meta{flex-wrap:wrap;gap:10px}.education-side{grid-column:1;grid-template-columns:1fr;padding-top:17px}.contact{padding-bottom:75px}.contact-panel{padding:30px 22px;grid-template-columns:1fr;gap:32px}.contact-content h2{font-size:39px}.footer{padding:20px 0;flex-wrap:wrap}.footer>span{order:3;width:100%;line-height:1.6}.footer-brand{transform:none}.back-top{margin-left:auto}}
 @media(max-width:390px){.hero h1{font-size:44px}.skills-grid{grid-template-columns:1fr}.hero-visual{height:340px}.float-chip{font-size:9px;padding:8px}.code-content{font-size:10px}.contact-content h2{font-size:34px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Readability + refreshed premium midnight palette */
+:root{
+  --bg:#080d19;
+  --panel:#111a2b;
+  --line:rgba(164,187,224,.19);
+  --muted:#b2bfd2;
+  --cyan:#65f0df;
+  --violet:#a99bff;
+  --pink:#ff9bd7;
+}
+body{font-size:16px;color:#f3f6ff}
+.nav-links>a{font-size:13px;color:#c3cee0}
+.nav-links .nav-cta{font-size:13px}
+.hero-kicker{font-size:13px}
+.hero-description{font-size:17px;line-height:1.85;color:#c0ccdf;max-width:530px}
+.button{font-size:14px;padding:15px 21px}
+.hero-socials{font-size:11px;color:#aab8ce}
+.availability,.eyebrow{font-size:11px}
+.section-head h2,.education-content h2{font-size:clamp(38px,4.3vw,54px)}
+.section-head>p{font-size:16px;color:#b2bfd2}
+.story-lead{font-size:22px}
+.about-story>p:not(.story-lead){font-size:15px;line-height:1.9;color:#b2bfd2}
+.text-link{font-size:14px}
+.stat-card label{font-size:10px}
+.stat-card small{font-size:12px;color:#a6b4ca}
+.experience-tag,.project-category,.project-number{font-size:10px}
+.experience-card h3{font-size:23px}
+.company-line{font-size:14px}
+.experience-date{font-size:12px;color:#aebbd0}
+.experience-card li{font-size:14px;line-height:1.8;color:#bac6d9}
+.skill-card h3{font-size:18px}
+.skill-pills span,.project-stack span{font-size:11px;color:#c2cde0}
+.toolbelt-label{font-size:10px}
+.toolbelt-items span{font-size:13px;color:#c2cde0}
+.project-info h3{font-size:22px}
+.project-info>p{font-size:14px;line-height:1.85;color:#b2bfd2}
+.project-impact{font-size:13px}
+.project-footnote{font-size:12px;color:#aab7cc}
+.education-content h3{font-size:17px}
+.education-content p{font-size:14px;color:#b2bfd2}
+.education-meta{font-size:11px}
+.achievement b{font-size:13px}
+.achievement small{font-size:11px;color:#aebbd0}
+.contact-content h2{font-size:clamp(42px,5vw,62px)}
+.contact-content>p{font-size:15px;line-height:1.9;color:#c0ccdf}
+.contact-details>a{font-size:13px}
+.contact-details>a small{font-size:10px}
+.contact-location{font-size:12px;color:#aebbd0}
+.footer>span{font-size:12px;color:#9baac1}
+.back-top{font-size:10px}
+.gradient-text{background:linear-gradient(105deg,#65f0df 0%,#9c9bff 52%,#ff9bd7 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.button-primary{background:linear-gradient(110deg,#65f0df,#9d9bff);box-shadow:0 8px 32px rgba(101,240,223,.2)}
+.button-primary:hover{box-shadow:0 10px 38px rgba(169,155,255,.3)}
+.nav-links .nav-cta{border-color:rgba(101,240,223,.5);background:rgba(101,240,223,.06)}
+.experience-card,.skill-card,.project-card,.stats-panel{background:linear-gradient(145deg,rgba(19,30,50,.96),rgba(11,18,33,.94))}
+.contact-panel{background:linear-gradient(115deg,#14243a,#171a36 65%,#241a38);border-color:rgba(101,240,223,.28)}
+.contact-orb{background:radial-gradient(circle,rgba(101,240,223,.2),rgba(169,155,255,.14) 48%,transparent 70%)}
+@media(max-width:900px){
+  .hero-description{font-size:16px}
+  .section-head h2{font-size:clamp(36px,5vw,48px)}
+}
+@media(max-width:680px){
+  .nav-links>a{font-size:15px}
+  .hero-description{font-size:16px}
+  .section-head h2{font-size:clamp(34px,9vw,42px)}
+  .section-head>p{font-size:15px}
+  .story-lead{font-size:20px}
+  .about-story>p:not(.story-lead){font-size:15px}
+  .experience-card h3{font-size:20px}
+  .experience-card li{font-size:13px}
+  .skill-card h3{font-size:16px}
+  .skill-pills span{font-size:10px}
+  .project-info h3{font-size:21px}
+  .project-info>p{font-size:14px}
+  .contact-content h2{font-size:clamp(37px,10vw,46px)}
+  .contact-content>p{font-size:15px}
+  .contact-details>a{font-size:13px}
+}
