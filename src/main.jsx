@@ -11,7 +11,7 @@ import "./styles.css";
 
 const email = "vs1010792@gmail.com";
 const phone = "+91 7778083487";
-const github = "https://github.com/Vraj-45";
+const github = "https://github.com/vraj22cs081";
 const skills = [
   { title: "Frontend", icon: Monitor, items: ["React.js", "Next.js", "JavaScript", "TypeScript", "HTML5", "CSS3", "Tailwind CSS", "React Query"] },
   { title: "Mobile", icon: Smartphone, items: ["React Native", "Expo", "Expo Router", "NativeWind", "Zod"] },
